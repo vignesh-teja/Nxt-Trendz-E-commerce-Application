@@ -1,0 +1,44 @@
+/* Write your CSS here */
+.cart-summary-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+}
+
+.total-heading {
+  color: #616e7c;
+  font-size: 20px;
+  font-family: Roboto;
+  margin-bottom: 0px;
+  word-spacing: 1px;
+}
+
+.total-amount {
+  color: black;
+  font-size: 24px;
+  font-family: Roboto;
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+
+.cart-items-count {
+  color:  #171f46;
+  font-size: 18px;
+  font-family: Roboto;
+  margin-bottom: 0px;
+  margin-top: 5px;
+}
+
+.check-out-btn {
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-family: Roboto;
+  font-size: 16px;
+  text-align: center;
+  height: 35px;
+  border: 0px;
+  width: 200px;
+  margin-top: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
